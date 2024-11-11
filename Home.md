@@ -6,3 +6,5 @@ This is a documentation for Jonny's fork of Beatrun. For now there is not that m
 
 [You can find how to install Beatrun here](../Installation)\
 [Check FAQ if you have questions/bugs](../FAQ)
+
+If you can't find your question in the FAQ, feel free to join our [Discord](https://discord.gg/93Psubbgsg)!
