@@ -37,11 +37,6 @@ r_flashlightdepthtexture 0
 
 ## "I can't roll! I'm sliding instead of rolling! Gettings stuck after a slide!"
 
-I'm not completely sure why this is happening. Could be hooks load order issue, idk, sorce :shrug:
+**I think we fixed this bug! Update your Beatrun to at least 1.0.21!**
 
-For now, this what *maybe* can help:
-
-- Changing from Singleplayer to Multiplayer and back.
-- Installing/uninstalling VManip (it's not mandatory to play actually, as using x64 version of the game!)
-- Installing/uninstalling weapon bases (MW Base for example)
-- Switching to/from x64 version of the game.
+If you'll still encounter this bug, let me know in our Discord or in GitHub Issues!
