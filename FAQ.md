@@ -22,7 +22,8 @@ I have no intentions to add them.
 
 ## Maps
 
-Beatrun maps start with `br_`. Any map that works in Sandbox should work but maps with `br_` tag are designed to be used with Beatrun.
+Beatrun maps start with `br_` tag.\
+Any map that works in Sandbox should work but maps with `br_` tag are designed to be used with Beatrun.
 
 ## Flashlight Shadows Fix
 
@@ -35,7 +36,7 @@ This command fixes the bug when you can see your own shadow from your flashlight
 r_flashlightdepthtexture 0
 ```
 
-## "I can't roll! I'm sliding instead of rolling! Gettings stuck after a slide!"
+## "I can't roll! I'm sliding instead of rolling! Getting stuck after a slide!"
 
 **I think we fixed this bug! Update your Beatrun to at least 1.0.21!**
 
