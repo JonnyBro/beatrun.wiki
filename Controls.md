@@ -2,9 +2,8 @@
 
 **Default bindings for Beatrun!**
 
-> [NOTE]
 > You can find videos on YouTube explaining how to play Beatrun.\
-> Those controls will be familiar to those who played Mirror's Edge.
+> Those controls will be familiar to those who played Mirror's Edge.\
 > This list doesn't contain all controls, there is some *hidden* ones, catch 'em all!
 
 ### Binds reference
