@@ -22,7 +22,7 @@ I have no intentions to add them.
 
 ## Maps
 
-Beatrun maps start with `br_`. Any map would work but those with `br_` tag are designed to be used with this gamemode.
+Beatrun maps start with `br_`. Any map that works in Sandbox should work but maps with `br_` tag are designed to be used with Beatrun.
 
 ## Flashlight Shadows Fix
 
