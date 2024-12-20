@@ -36,6 +36,10 @@ This command fixes the bug when you can see your own shadow from your flashlight
 r_flashlightdepthtexture 0
 ```
 
+**OR**
+
+You can use [this](https://steamcommunity.com/sharedfiles/filedetails/?id=3108216285) addon and move the flashlight forward a bit.
+
 ## "I can't roll! I'm sliding instead of rolling! Getting stuck after a slide!"
 
 **I think we fixed this bug! Update your Beatrun to at least 1.0.21!**
