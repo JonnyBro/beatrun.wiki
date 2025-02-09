@@ -1,5 +1,3 @@
-# Controls
-
 **Default bindings for Beatrun!**
 
 > [!NOTE]
