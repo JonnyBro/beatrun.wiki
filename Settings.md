@@ -1,8 +1,6 @@
-# Settings
-
 **Changing your Beatrun settings!**
 
-## How?
+# How?
 
 **All** Beatrun settings can be changed in Tools menu!
 
