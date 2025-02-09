@@ -5,7 +5,7 @@
 > Those controls will be familiar to those who played Mirror's Edge.\
 > This list doesn't contain all controls, there is some *hidden* ones, catch 'em all!
 
-### Binds reference
+# Binds reference
 
 - Shift - `+speed`
 - Space - `+jump`
@@ -15,7 +15,7 @@
 - E - `+use`
 - R - `+reload`
 
-### While using Runner Hands
+## While using Runner Hands
 
 - WASD - Move
 - Space - Jump
@@ -26,12 +26,12 @@
 - R - Respawn
 - F4 - Courses menu
 
-### While using a weapon
+## While using a weapon
 
 - Shift - Sprint
 - RMB (if enabled in settings) - Turn around (mid-air)
 
-## Basic Moves
+# Basic Moves
 
 - RMB + A/D - Side step (gives speed boost)
 - Side Step + Jump - Quake Jump (big boost in speed)
