@@ -1,14 +1,12 @@
-# Frequently Asked Questions / Known Bugs
-
-## How to Build Courses
+# How to Build Courses
 
 *I hope someone makes a video for me =(.*
 
-## How to Use Courses Database
+# How to Use Courses Database
 
 *I'll make a video when I can.*
 
-## Built-in Gamemodes
+# Built-in Gamemodes
 
 There are 3 gamemodes in Beatrun:
 
@@ -16,16 +14,16 @@ There are 3 gamemodes in Beatrun:
 2. Infection - You need to touch other players and infect them, making them infected as you are.
 3. Deathmatch (added by Jonny_Bro) - Just a DM gamemode, nothing special.
 
-## Third Person Animations
+# Third Person Animations
 
 I have no intentions to add them.
 
-## Maps
+# Maps
 
 Beatrun maps start with `br_` tag.\
 Any map that works in Sandbox should work but maps with `br_` tag are designed to be used with Beatrun.
 
-## Flashlight Shadows Fix
+# Flashlight Shadows Fix
 
 This command fixes the bug when you can see your own shadow from your flashlight.
 
@@ -40,7 +38,7 @@ r_flashlightdepthtexture 0
 
 You can use [this](https://steamcommunity.com/sharedfiles/filedetails/?id=3108216285) addon and move the flashlight forward a bit.
 
-## "I can't roll! I'm sliding instead of rolling! Getting stuck after a slide!"
+# "I can't roll! I'm sliding instead of rolling! Getting stuck after a slide!"
 
 **I think we fixed this bug! Update your Beatrun to at least 1.0.21!**
 
