@@ -36,7 +36,7 @@ r_flashlightdepthtexture 0
 
 **OR**
 
-You can use [this](https://steamcommunity.com/sharedfiles/filedetails/?id=3108216285) addon and move the flashlight forward a bit.
+Use any custom flashlight addon.
 
 # "I can't roll! I'm sliding instead of rolling! Getting stuck after a slide!"
 
