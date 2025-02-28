@@ -1,6 +1,6 @@
 # How to Build Courses
 
-*I hope someone makes a video for me =(.*
+[Video Guide by Vremura](https://youtu.be/wqFu39_liq8)
 
 # How to Use Courses Database
 
