@@ -25,18 +25,11 @@ Any map that works in Sandbox should work but maps with `br_` tag are designed t
 
 # Flashlight Shadows Fix
 
-This command fixes the bug when you can see your own shadow from your flashlight.
+> [!WARNING]
+> As of version **1.0.78** this bug was fixed! (Thanks @Global0Silver)
 
-> [!NOTE]
-> This bug is may be fixable but I'm not sure.
-
-```lua
-r_flashlightdepthtexture 0
-```
-
-**OR**
-
-Use any custom flashlight addon.
+~~Use this command to fix the bug when you can see your own shadow from your flashlight.~~\
+~~`r_flashlightdepthtexture 0`~~
 
 # "I can't roll! I'm sliding instead of rolling! Getting stuck after a slide!"
 
