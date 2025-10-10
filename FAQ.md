@@ -33,6 +33,7 @@ Any map that works in Sandbox should work but maps with `br_` tag are designed t
 
 # "I can't roll! I'm sliding instead of rolling! Getting stuck after a slide!"
 
-**I think we fixed this bug! Update your Beatrun to at least 1.0.21!**
+> [!WARNING]
+> As of version **1.0.21** this bug was fixed!
 
-If you'll still encounter this bug, let me know in our Discord or in GitHub Issues!
+~~If you'll still encounter this bug, let me know in our Discord or in GitHub Issues!~~
